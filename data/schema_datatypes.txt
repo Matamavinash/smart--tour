@@ -1,0 +1,262 @@
+Schema Data Types (derived from strict_clean dataset)
+====================================================
+
+accessibility: string
+
+accommodation_types: array
+
+activities_available: array
+
+altitude_m: integer
+
+atm_availability: string
+
+average_temperature: object
+  - monsoon: string
+  - summer: string
+  - winter: string
+
+avoid_seasons: array
+
+best_seasons: array
+
+budget_category: object
+  - accommodation_range: array
+  - activities_range: array
+  - food_range: array
+  - local_transport_range: array
+  - total_daily_range: array
+
+coordinates: object
+  - latitude: number
+  - longitude: number
+
+data_sources: array
+
+destination_name: string
+
+district: string
+
+festivals_events: string
+
+food_scene: string
+
+hidden_gems: array
+
+id: integer
+
+ideal_days: ['integer', 'number']
+
+ideal_for: array
+
+ideal_for_why: object
+  - Active_travellers: string
+  - Adventure_road_trippers: string
+  - Adventure_seekers: string
+  - Adventure_travellers: string
+  - Architecture_lovers: string
+  - Ashram_visitors: string
+  - Backpackers: string
+  - Beginner_birders: string
+  - Birders: string
+  - Birders_and_nature_lovers: string
+  - Birdwatchers: string
+  - Buddhist_culture_lovers: string
+  - Buddhist_pilgrims: string
+  - Café_and_food_lovers: string
+  - Coffee_and_nature_lovers: string
+  - Coffee_lovers: string
+  - Couple: string
+  - Couples: string
+  - Culture_and_festival_lovers: string
+  - Culture_lovers: string
+  - Culture_plus_sea_travellers: string
+  - Culture_seekers: string
+  - Day_trip_from_Delhi: string
+  - Devotees: string
+  - Divers_and_snorkellers: string
+  - Eco_travellers: string
+  - Experienced_road_travellers: string
+  - Experienced_trekkers: string
+  - Families: string
+  - Families_from_Ahmedabad: string
+  - Families_with_kids: string
+  - Family_with_elderly: string
+  - Family_with_kids: string
+  - Festival_goers: string
+  - First_time_Andaman_visitors: string
+  - First_time_Ganga_visitors: string
+  - First_time_Himalayan_pilgrims: string
+  - First_time_Sikkim_travellers: string
+  - First_time_desert_visitors: string
+  - First_time_hill_station_visitors: string
+  - First_time_safari_goers: string
+  - First_time_skiers: string
+  - First_time_spiritual_travellers: string
+  - First_time_tiger_safari_travellers: string
+  - First_time_visitors: string
+  - Fit_trekkers: string
+  - Food_lovers: string
+  - Friends: string
+  - Golden_Triangle_travellers: string
+  - Handicraft_shoppers: string
+  - Heritage_enthusiasts: string
+  - Heritage_lovers: string
+  - History_and_architecture_lovers: string
+  - History_buff: string
+  - History_buffs: string
+  - History_lovers: string
+  - Honeymooners: string
+  - Landscape_photographers: string
+  - Macro_and_herp_photographers: string
+  - Meditation_practitioners: string
+  - Meditation_seekers: string
+  - Monastery_and_culture_lovers: string
+  - Monsoon_chasers: string
+  - Monsoon_experience_seekers: string
+  - Monsoon_photographers: string
+  - Mountain_photographers: string
+  - Music_and_cafe_lovers: string
+  - Nature_enthusiasts: string
+  - Nature_lovers: string
+  - Nature_photographers: string
+  - Nature_research_and_herp_fans: string
+  - Nature_spiritual_seekers: string
+  - Offbeat_explorers: string
+  - Offbeat_island_lovers: string
+  - Offbeat_mountain_lovers: string
+  - Offbeat_travellers: string
+  - Photographers: string
+  - Photography_enthusiasts: string
+  - Pilgrim_families: string
+  - Pilgrims: string
+  - Pilgrims_who_enjoy_beaches: string
+  - Quick_safari_from_Nagpur: string
+  - Quiet_beach_lovers: string
+  - Quiet_beach_seekers: string
+  - Quiet_seekers: string
+  - Remote_workers: string
+  - Repeat_safari_travellers: string
+  - Road_trip_lovers: string
+  - Road_trippers: string
+  - Road_trippers_from_Dalhousie: string
+  - Road_trippers_from_Kerala/Karnataka: string
+  - Scenery_lovers: string
+  - Scenery_seekers: string
+  - Serious_monson_chasers: string
+  - Serious_wildlife_photographers: string
+  - Skiers_and_snowboarders: string
+  - Slow_travelers: string
+  - Slow_travellers: string
+  - Snorkellers: string
+  - Snorkelling_beginners: string
+  - Snow_and_high_altitude_lovers: string
+  - Solo: string
+  - Solo_travellers: string
+  - Spiritual_seekers: string
+  - Spiritual_travellers: string
+  - Sunset_chasers: string
+  - Tea_and_heritage_lovers: string
+  - Tea_and_nature_lovers: string
+  - Tea_enthusiasts: string
+  - Train_journey_fans: string
+  - Travellers_heading_to_Cherrapunji/Dawki: string
+  - Trekkers: string
+  - Trekking_enthusiasts: string
+  - Water_sports_lovers: string
+  - Waterfall_and_nature_lovers: string
+  - Waterfall_chasers: string
+  - Weekend_getaway_seekers_from_Mumbai/Pune: string
+  - Weekend_getaways_from_Chennai: string
+  - Weekend_travellers_from_Delhi: string
+  - Wellness_travellers: string
+  - Wildlife_and_birders: string
+  - Wildlife_enthusiasts: string
+  - Wildlife_photographers: string
+  - Writers_and_remote_workers: string
+  - Yoga_seekers: string
+
+internet_connectivity: string
+
+language_spoken: array
+
+last_updated: string
+
+local_cuisine_must_try: array
+
+local_culture: string
+
+local_customs: string
+
+luxury_category: object
+  - accommodation_range: array
+  - activities_range: array
+  - food_range: array
+  - local_transport_range: array
+  - total_daily_range: array
+
+maximum_days: integer
+
+mid_range_category: object
+  - accommodation_range: array
+  - activities_range: array
+  - food_range: array
+  - local_transport_range: array
+  - total_daily_range: array
+
+minimum_days: ['integer', 'number']
+
+mobile_network: array
+
+nearest_airport: object
+  - distance_km: integer
+  - name: string
+
+nearest_major_city: object
+  - distance_km: integer
+  - name: string
+
+nearest_railway_station: object
+  - distance_km: ['integer', 'null']
+  - name: string
+
+off_season: string
+
+peak_tourist_season: string
+
+permits_details: string
+
+permits_required: boolean
+
+popularity_score: integer
+
+primary_attractions: array
+
+rainfall_pattern: string
+
+recent_developments: string
+
+region: string
+
+road_connectivity: string
+
+safety_notes: string
+
+safety_rating: integer
+
+shopping_highlights: array
+
+special_considerations: string
+
+state: string
+
+suggested_itinerary: string
+
+sustainability_notes: string
+
+trip_types: array
+
+unique_experiences: string
+
+user_reviews_summary: string
+

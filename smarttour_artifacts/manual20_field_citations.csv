@@ -1,0 +1,81 @@
+destination_name,state,field,value,source_url,source_type
+Gateway of India,Maharashtra,trip_types,"['heritage', 'history', 'photography', 'short_break']",https://en.wikipedia.org/wiki/Gateway_of_India,manual_mapping_verified
+Gateway of India,Maharashtra,activities,"['heritage walks', 'photography', 'boat rides']",https://en.wikipedia.org/wiki/Gateway_of_India,manual_mapping_verified
+Gateway of India,Maharashtra,unique_experiences,"The Gateway of India is an arch-monument, completed in 1924, on the waterfront of Mumbai, Maharashtra, India.",https://en.wikipedia.org/wiki/Gateway_of_India,wikipedia_summary_or_official
+Gateway of India,Maharashtra,permits_required,False,https://maharashtratourism.gov.in/,additions_source_policy
+Qutub Minar,Delhi,trip_types,"['heritage', 'history', 'photography', 'unesco']",https://en.wikipedia.org/wiki/Qutb_Minar,manual_mapping_verified
+Qutub Minar,Delhi,activities,"['heritage walks', 'photography']",https://en.wikipedia.org/wiki/Qutb_Minar,manual_mapping_verified
+Qutub Minar,Delhi,unique_experiences,"The Qutb Minar, also spelled Qutub Minar and Qutab Minar, is a minaret and victory tower, built during the Delhi sultanate, and comprising the Qutb complex, a UNESCO World Heritage Site in Mehrauli, South Delhi, India.",https://en.wikipedia.org/wiki/Qutb_Minar,wikipedia_summary_or_official
+Qutub Minar,Delhi,permits_required,False,https://delhitourism.gov.in/,additions_source_policy
+Victoria Memorial Hall,West Bengal,trip_types,"['heritage', 'history', 'cultural', 'photography']","https://en.wikipedia.org/wiki/Victoria_Memorial,_Kolkata",manual_mapping_verified
+Victoria Memorial Hall,West Bengal,activities,"['museum visits', 'heritage walks', 'photography']","https://en.wikipedia.org/wiki/Victoria_Memorial,_Kolkata",manual_mapping_verified
+Victoria Memorial Hall,West Bengal,unique_experiences,"The Victoria Memorial is a large marble monument in the Maidan in Central Kolkata (Calcutta), having its entrance on the Queen's Way.","https://en.wikipedia.org/wiki/Victoria_Memorial,_Kolkata",wikipedia_summary_or_official
+Victoria Memorial Hall,West Bengal,permits_required,False,https://wbtourism.gov.in/,additions_source_policy
+Marina Beach,Tamil Nadu,trip_types,"['beach', 'nature', 'photography', 'short_break']",https://en.wikipedia.org/wiki/Marina_Beach,manual_mapping_verified
+Marina Beach,Tamil Nadu,activities,"['beach walks', 'photography', 'sunrise sunset views']",https://en.wikipedia.org/wiki/Marina_Beach,manual_mapping_verified
+Marina Beach,Tamil Nadu,unique_experiences,"Marina Beach, or simply the Marina, is a natural urban beach in Chennai, Tamil Nadu, India, along the Bay of Bengal.",https://en.wikipedia.org/wiki/Marina_Beach,wikipedia_summary_or_official
+Marina Beach,Tamil Nadu,permits_required,False,https://www.tamilnadutourism.tn.gov.in/,additions_source_policy
+Lalbagh Botanical Garden,Karnataka,trip_types,"['nature', 'photography', 'short_break']",https://en.wikipedia.org/wiki/Lal_Bagh,manual_mapping_verified
+Lalbagh Botanical Garden,Karnataka,activities,"['garden walks', 'photography']",https://en.wikipedia.org/wiki/Lal_Bagh,manual_mapping_verified
+Lalbagh Botanical Garden,Karnataka,unique_experiences,"Lalbagh Botanical Garden or simply Lalbagh, is a botanical garden in Bengaluru, India.",https://en.wikipedia.org/wiki/Lal_Bagh,wikipedia_summary_or_official
+Lalbagh Botanical Garden,Karnataka,permits_required,False,https://www.karnatakatourism.org/,additions_source_policy
+Charminar,Telangana,trip_types,"['heritage', 'history', 'cultural', 'photography']",https://en.wikipedia.org/wiki/Charminar,manual_mapping_verified
+Charminar,Telangana,activities,"['heritage walks', 'photography']",https://en.wikipedia.org/wiki/Charminar,manual_mapping_verified
+Charminar,Telangana,unique_experiences,"The Charminar is a monument located in Hyderabad, Telangana, India.",https://en.wikipedia.org/wiki/Charminar,wikipedia_summary_or_official
+Charminar,Telangana,permits_required,False,https://tourism.telangana.gov.in/,additions_source_policy
+Mehrangarh Fort,Rajasthan,trip_types,"['heritage', 'history', 'photography']",https://en.wikipedia.org/wiki/Mehrangarh,manual_mapping_verified
+Mehrangarh Fort,Rajasthan,activities,"['fort tours', 'heritage walks', 'photography']",https://en.wikipedia.org/wiki/Mehrangarh,manual_mapping_verified
+Mehrangarh Fort,Rajasthan,unique_experiences,"Mehrangarh is a historic fort located in Jodhpur, Rajasthan, India.",https://en.wikipedia.org/wiki/Mehrangarh,wikipedia_summary_or_official
+Mehrangarh Fort,Rajasthan,permits_required,False,https://www.tourism.rajasthan.gov.in/,additions_source_policy
+Brahma Temple (Pushkar),Rajasthan,trip_types,"['spiritual', 'cultural', 'heritage', 'pilgrimage']","https://en.wikipedia.org/wiki/Brahma_Temple,_Pushkar",manual_mapping_verified
+Brahma Temple (Pushkar),Rajasthan,activities,"['temple visits', 'ritual observation', 'photography']","https://en.wikipedia.org/wiki/Brahma_Temple,_Pushkar",manual_mapping_verified
+Brahma Temple (Pushkar),Rajasthan,unique_experiences,"Brahma Temple, Pushkar is a Hindu temple situated at Pushkar in the Indian state of Rajasthan, close to the sacred Pushkar Lake to which its legend has an indelible link.","https://en.wikipedia.org/wiki/Brahma_Temple,_Pushkar",wikipedia_summary_or_official
+Brahma Temple (Pushkar),Rajasthan,permits_required,False,https://www.tourism.rajasthan.gov.in/,additions_source_policy
+Dilwara Temples,Rajasthan,trip_types,"['spiritual', 'cultural', 'heritage', 'pilgrimage']",https://en.wikipedia.org/wiki/Dilwara_Temples,manual_mapping_verified
+Dilwara Temples,Rajasthan,activities,"['temple visits', 'heritage walks']",https://en.wikipedia.org/wiki/Dilwara_Temples,manual_mapping_verified
+Dilwara Temples,Rajasthan,unique_experiences,"The Delwada Temples or Delvada Temples are a group of Śvētāmbara Jain temples located about 2+1⁄2 kilometres from the Mount Abu settlement in Sirohi District, Rajasthan's only hill station.",https://en.wikipedia.org/wiki/Dilwara_Temples,wikipedia_summary_or_official
+Dilwara Temples,Rajasthan,permits_required,False,https://www.tourism.rajasthan.gov.in/,additions_source_policy
+Coaker's Walk,Tamil Nadu,trip_types,"['nature', 'photography', 'short_break']",https://en.wikipedia.org/wiki/Kodaikanal,manual_mapping_verified
+Coaker's Walk,Tamil Nadu,activities,"['viewpoint walks', 'photography']",https://en.wikipedia.org/wiki/Kodaikanal,manual_mapping_verified
+Coaker's Walk,Tamil Nadu,unique_experiences,"Kodaikanal is a municipality and hill station in Dindigul district in the state of Tamil Nadu, India.",https://en.wikipedia.org/wiki/Kodaikanal,wikipedia_summary_or_official
+Coaker's Walk,Tamil Nadu,permits_required,False,https://www.tamilnadutourism.tn.gov.in/,additions_source_policy
+Yercaud Lake & Anna Park,Tamil Nadu,trip_types,"['nature', 'photography', 'short_break']",https://en.wikipedia.org/wiki/Yercaud,manual_mapping_verified
+Yercaud Lake & Anna Park,Tamil Nadu,activities,"['lake walks', 'park visits', 'photography']",https://en.wikipedia.org/wiki/Yercaud,manual_mapping_verified
+Yercaud Lake & Anna Park,Tamil Nadu,unique_experiences,"Yercaud, also spelt Erkad, is a town and hill station in Salem District in Tamil Nadu, India.",https://en.wikipedia.org/wiki/Yercaud,wikipedia_summary_or_official
+Yercaud Lake & Anna Park,Tamil Nadu,permits_required,False,https://www.tamilnadutourism.tn.gov.in/,additions_source_policy
+Diu Fort,Dadra and Nagar Haveli and Daman and Diu,trip_types,"['heritage', 'history', 'photography', 'coastal']",https://en.wikipedia.org/wiki/Dadra_and_Nagar_Haveli_and_Daman_and_Diu,manual_mapping_verified
+Diu Fort,Dadra and Nagar Haveli and Daman and Diu,activities,"['fort tours', 'photography']",https://en.wikipedia.org/wiki/Dadra_and_Nagar_Haveli_and_Daman_and_Diu,manual_mapping_verified
+Diu Fort,Dadra and Nagar Haveli and Daman and Diu,unique_experiences,Dadra and Nagar Haveli and Daman and Diu is a union territory in India.,https://en.wikipedia.org/wiki/Dadra_and_Nagar_Haveli_and_Daman_and_Diu,wikipedia_summary_or_official
+Diu Fort,Dadra and Nagar Haveli and Daman and Diu,permits_required,False,https://www.daman.nic.in/tourism/,additions_source_policy
+Devka Beach,Dadra and Nagar Haveli and Daman and Diu,trip_types,"['beach', 'nature', 'photography', 'short_break']","https://en.wikipedia.org/wiki/Daman,_India",manual_mapping_verified
+Devka Beach,Dadra and Nagar Haveli and Daman and Diu,activities,"['beach walks', 'photography']","https://en.wikipedia.org/wiki/Daman,_India",manual_mapping_verified
+Devka Beach,Dadra and Nagar Haveli and Daman and Diu,unique_experiences,Daman is a city and the administrative capital of the Indian union territory of Dadra and Nagar Haveli and Daman and Diu.,"https://en.wikipedia.org/wiki/Daman,_India",wikipedia_summary_or_official
+Devka Beach,Dadra and Nagar Haveli and Daman and Diu,permits_required,False,https://www.daman.nic.in/tourism/,additions_source_policy
+Jagannath Temple (Puri),Odisha,trip_types,"['spiritual', 'cultural', 'pilgrimage', 'heritage']","https://en.wikipedia.org/wiki/Jagannath_Temple,_Puri",manual_mapping_verified
+Jagannath Temple (Puri),Odisha,activities,"['temple visits', 'ritual observation']","https://en.wikipedia.org/wiki/Jagannath_Temple,_Puri",manual_mapping_verified
+Jagannath Temple (Puri),Odisha,unique_experiences,"The Jagannath Temple is a Hindu temple dedicated to Jagannath, a form of Vishnu.","https://en.wikipedia.org/wiki/Jagannath_Temple,_Puri",wikipedia_summary_or_official
+Jagannath Temple (Puri),Odisha,permits_required,False,https://odishatourism.gov.in/,additions_source_policy
+Konark Sun Temple,Odisha,trip_types,"['heritage', 'cultural', 'photography', 'unesco']",https://en.wikipedia.org/wiki/Konark_Sun_Temple,manual_mapping_verified
+Konark Sun Temple,Odisha,activities,"['heritage walks', 'photography']",https://en.wikipedia.org/wiki/Konark_Sun_Temple,manual_mapping_verified
+Konark Sun Temple,Odisha,unique_experiences,"Konark Sun Temple is a 13th-century CE Hindu Sun temple at Konark about 35 kilometres (22 mi) northeast from Puri city on the coastline in Puri district, Odisha, India.",https://en.wikipedia.org/wiki/Konark_Sun_Temple,wikipedia_summary_or_official
+Konark Sun Temple,Odisha,permits_required,False,https://odishatourism.gov.in/,additions_source_policy
+Lingaraj Temple,Odisha,trip_types,"['spiritual', 'cultural', 'pilgrimage', 'heritage']",https://en.wikipedia.org/wiki/Lingaraja_Temple,manual_mapping_verified
+Lingaraj Temple,Odisha,activities,"['temple visits', 'ritual observation']",https://en.wikipedia.org/wiki/Lingaraja_Temple,manual_mapping_verified
+Lingaraj Temple,Odisha,unique_experiences,"Lingaraja Temple is a Hindu temple dedicated to Shiva and is one of the oldest temples in Bhubaneswar, the capital of the Indian state of Odisha, India.",https://en.wikipedia.org/wiki/Lingaraja_Temple,wikipedia_summary_or_official
+Lingaraj Temple,Odisha,permits_required,False,https://odishatourism.gov.in/,additions_source_policy
+Dhamek Stupa,Uttar Pradesh,trip_types,"['spiritual', 'heritage', 'cultural', 'history']",https://en.wikipedia.org/wiki/Dhamek_Stupa,manual_mapping_verified
+Dhamek Stupa,Uttar Pradesh,activities,"['site visits', 'heritage walks']",https://en.wikipedia.org/wiki/Dhamek_Stupa,manual_mapping_verified
+Dhamek Stupa,Uttar Pradesh,unique_experiences,"Dhamek Stupa is a massive stupa located in Deer Park at Sarnath in the state of Uttar Pradesh, India.",https://en.wikipedia.org/wiki/Dhamek_Stupa,wikipedia_summary_or_official
+Dhamek Stupa,Uttar Pradesh,permits_required,False,https://uptourism.gov.in/,additions_source_policy
+Shri Krishna Janmabhoomi Temple,Uttar Pradesh,trip_types,"['spiritual', 'pilgrimage', 'cultural']",https://en.wikipedia.org/wiki/Ram_Mandir,manual_mapping_verified
+Shri Krishna Janmabhoomi Temple,Uttar Pradesh,activities,"['temple visits', 'ritual observation']",https://en.wikipedia.org/wiki/Ram_Mandir,manual_mapping_verified
+Shri Krishna Janmabhoomi Temple,Uttar Pradesh,unique_experiences,"The Ram Mandir is a Hindu temple complex in Ayodhya, Uttar Pradesh, India.",https://en.wikipedia.org/wiki/Ram_Mandir,wikipedia_summary_or_official
+Shri Krishna Janmabhoomi Temple,Uttar Pradesh,permits_required,False,https://uptourism.gov.in/,additions_source_policy
+Prem Mandir,Uttar Pradesh,trip_types,"['spiritual', 'cultural', 'photography', 'pilgrimage']","https://en.wikipedia.org/wiki/Prem_Mandir,_Vrindavan",manual_mapping_verified
+Prem Mandir,Uttar Pradesh,activities,"['temple visits', 'photography']","https://en.wikipedia.org/wiki/Prem_Mandir,_Vrindavan",manual_mapping_verified
+Prem Mandir,Uttar Pradesh,unique_experiences,"Prem Mandir UP is a Hindu temple in Vrindavan, Mathura district, Western Uttar Pradesh, India.","https://en.wikipedia.org/wiki/Prem_Mandir,_Vrindavan",wikipedia_summary_or_official
+Prem Mandir,Uttar Pradesh,permits_required,False,https://uptourism.gov.in/,additions_source_policy
+Meenakshi Amman Temple,Tamil Nadu,trip_types,"['spiritual', 'cultural', 'heritage', 'pilgrimage']",https://en.wikipedia.org/wiki/Meenakshi_Temple,manual_mapping_verified
+Meenakshi Amman Temple,Tamil Nadu,activities,"['temple visits', 'heritage walks', 'photography']",https://en.wikipedia.org/wiki/Meenakshi_Temple,manual_mapping_verified
+Meenakshi Amman Temple,Tamil Nadu,unique_experiences,"Meenakshi Temple, also known as Meenakshi Sundareswarar Temple, is a historic Hindu temple located on the southern bank of the Vaigai River in Madurai, Tamil Nadu, India.",https://en.wikipedia.org/wiki/Meenakshi_Temple,wikipedia_summary_or_official
+Meenakshi Amman Temple,Tamil Nadu,permits_required,False,https://www.tamilnadutourism.tn.gov.in/,additions_source_policy

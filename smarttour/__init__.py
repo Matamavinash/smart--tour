@@ -1,0 +1,2 @@
+"""SmartTour core package."""
+

@@ -1,0 +1,37 @@
+{
+  "default_weights": {
+    "trip_similarity": 0.3,
+    "budget": 0.15,
+    "season": 0.15,
+    "duration": 0.15,
+    "companions": 0.1,
+    "traveler_profile": 0.05,
+    "popularity_safety": 0.1,
+    "accessibility": 0.05,
+    "cf_score": 0.1,
+    "ltr_score": 0.05,
+    "weather": 0.03,
+    "distance": 0.02
+  },
+  "budget_levels": [
+    "budget",
+    "mid",
+    "luxury"
+  ],
+  "valid_seasons": [
+    "spring",
+    "summer",
+    "monsoon",
+    "autumn",
+    "winter"
+  ],
+  "valid_groups": [
+    "solo",
+    "couple",
+    "family",
+    "friends",
+    "any"
+  ],
+  "top_n_default": 5,
+  "strict_filtering": false
+}

@@ -1,0 +1,6 @@
+{
+  "targets": 20,
+  "updated_rows": 20,
+  "output_dataset": "smarttour_artifacts\\destinations_processed.manual20.csv",
+  "evidence_file": "smarttour_artifacts\\manual20_field_citations.csv"
+}

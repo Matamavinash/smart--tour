@@ -1,0 +1,13 @@
+{
+  "total_users_tested": 300,
+  "valid_users": 300,
+  "avg_constraint_satisfaction_strict": 0.504,
+  "avg_constraint_satisfaction_soft": 0.9166666666666666,
+  "avg_diversity_score": 0.5572637672398029,
+  "coverage_ratio": 0.79,
+  "unique_destinations_recommended": 79,
+  "total_destinations": 100,
+  "avg_popularity": 8.573099206349207,
+  "avg_safety": 7.82420238095238,
+  "avg_recommendation_score": 0.6948616067602179
+}

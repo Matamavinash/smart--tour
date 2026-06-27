@@ -1,0 +1,99 @@
+{
+  "user_input": {
+    "budget_level": "budget",
+    "trip_types": [
+      "nature",
+      "adventure"
+    ],
+    "preferred_season": "winter",
+    "traveling_with": "friends",
+    "duration_days": 5
+  },
+  "top_5_destinations": [
+    {
+      "rank": 1,
+      "destination_name": "Kerala Backwaters (Alappuzha & Kumarakom)",
+      "state": "Kerala",
+      "district": "Alappuzha, Kottayam",
+      "region": "South India",
+      "final_score": 0.7153993505113153,
+      "trip_similarity": 0.35355339059327373,
+      "budget_score": 1.0,
+      "season_score": 1.0,
+      "duration_score": 0.8,
+      "group_score": 0.7,
+      "popularity_safety": 0.8600000000000001,
+      "accessibility": 0.6666666666666666,
+      "popularity": 9,
+      "safety": 8
+    },
+    {
+      "rank": 2,
+      "destination_name": "Coorg (Kodagu)",
+      "state": "Karnataka",
+      "district": "Kodagu",
+      "region": "South India",
+      "final_score": 0.7033993505113153,
+      "trip_similarity": 0.35355339059327373,
+      "budget_score": 1.0,
+      "season_score": 1.0,
+      "duration_score": 0.8,
+      "group_score": 0.7,
+      "popularity_safety": 0.74,
+      "accessibility": 0.6666666666666666,
+      "popularity": 7,
+      "safety": 8
+    },
+    {
+      "rank": 3,
+      "destination_name": "Ooty (Udhagamandalam)",
+      "state": "Tamil Nadu",
+      "district": "Nilgiris",
+      "region": "South India",
+      "final_score": 0.6982016631383846,
+      "trip_similarity": 0.3162277660168379,
+      "budget_score": 1.0,
+      "season_score": 1.0,
+      "duration_score": 0.8,
+      "group_score": 0.7,
+      "popularity_safety": 0.8,
+      "accessibility": 0.6666666666666666,
+      "popularity": 8,
+      "safety": 8
+    },
+    {
+      "rank": 4,
+      "destination_name": "Munnar",
+      "state": "Kerala",
+      "district": "Idukki",
+      "region": "South India",
+      "final_score": 0.6922016631383846,
+      "trip_similarity": 0.3162277660168379,
+      "budget_score": 1.0,
+      "season_score": 1.0,
+      "duration_score": 0.8,
+      "group_score": 0.7,
+      "popularity_safety": 0.74,
+      "accessibility": 0.6666666666666666,
+      "popularity": 7,
+      "safety": 8
+    },
+    {
+      "rank": 5,
+      "destination_name": "Rishikesh",
+      "state": "Uttarakhand",
+      "district": "Dehradun",
+      "region": "North India",
+      "final_score": 0.6920660171779822,
+      "trip_similarity": 0.35355339059327373,
+      "budget_score": 1.0,
+      "season_score": 1.0,
+      "duration_score": 0.8,
+      "group_score": 0.3,
+      "popularity_safety": 0.8600000000000001,
+      "accessibility": 1.0,
+      "popularity": 9,
+      "safety": 8
+    }
+  ]
+}

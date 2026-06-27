@@ -1,0 +1,122 @@
+id,destination_name,field,value,source_url,source_type
+103,Gateway of India,trip_types,"['cultural', 'photography']",https://www.wikidata.org/wiki/Q864862,wikidata_instance_of
+103,Gateway of India,altitude_m,10.0,https://www.wikidata.org/wiki/Q864862,wikidata_elevation
+103,Gateway of India,unique_experiences,"The Gateway of India is an arch-monument, completed in 1924, on the waterfront of Mumbai, Maharashtra, India.",https://en.wikipedia.org/wiki/Gateway_of_India,wikipedia_summary_or_official
+104,Qutub Minar,trip_types,"['heritage', 'history', 'photography']",https://www.wikidata.org/wiki/Q187635,wikidata_instance_of
+104,Qutub Minar,unique_experiences,"The Qutb Minar, also spelled Qutub Minar and Qutab Minar, is a minaret and victory tower, built during the Delhi sultanate, and comprising the Qutb complex, a UNESCO World Heritage Site in Mehrauli, South Delhi, India.",https://en.wikipedia.org/wiki/Qutb_Minar,wikipedia_summary_or_official
+105,Victoria Memorial Hall,trip_types,"['heritage', 'history', 'photography']",https://www.wikidata.org/wiki/Q106348274,wikidata_instance_of
+105,Victoria Memorial Hall,unique_experiences,"The Victoria Memorial Hall is situated in Karnal city of Haryana, India.","https://en.wikipedia.org/wiki/Victoria_Memorial_Hall,_Karnal",wikipedia_summary_or_official
+106,Marina Beach,trip_types,"['beach', 'nature', 'photography']",https://www.wikidata.org/wiki/Q673659,wikidata_instance_of
+106,Marina Beach,unique_experiences,"Marina Beach, or simply the Marina, is a natural urban beach in Chennai, Tamil Nadu, India, along the Bay of Bengal.",https://en.wikipedia.org/wiki/Marina_Beach,wikipedia_summary_or_official
+107,Lalbagh Botanical Garden,trip_types,"['nature', 'photography', 'short_break']",https://www.wikidata.org/wiki/Q200711,wikidata_instance_of
+107,Lalbagh Botanical Garden,unique_experiences,"Lalbagh Botanical Garden or simply Lalbagh, is a botanical garden in Bengaluru, India.",https://en.wikipedia.org/wiki/Lal_Bagh,wikipedia_summary_or_official
+108,Charminar,trip_types,"['heritage', 'history', 'photography']",https://www.wikidata.org/wiki/Q1771696,wikidata_instance_of
+108,Charminar,unique_experiences,"The Charminar is a monument located in Hyderabad, Telangana, India.",https://en.wikipedia.org/wiki/Charminar,wikipedia_summary_or_official
+109,Mehrangarh Fort,trip_types,"['heritage', 'history', 'photography']",https://www.wikidata.org/wiki/Q1483099,wikidata_instance_of
+109,Mehrangarh Fort,unique_experiences,"Mehrangarh is a historic fort located in Jodhpur, Rajasthan, India.",https://en.wikipedia.org/wiki/Mehrangarh,wikipedia_summary_or_official
+110,Brahma Temple (Pushkar),trip_types,"['spiritual', 'cultural', 'heritage']",https://www.tourism.rajasthan.gov.in/,wikidata_instance_of
+110,Brahma Temple (Pushkar),unique_experiences,Official source: https://www.tourism.rajasthan.gov.in/,https://www.tourism.rajasthan.gov.in/,wikipedia_summary_or_official
+111,Dilwara Temples,trip_types,"['spiritual', 'cultural', 'heritage']",https://www.wikidata.org/wiki/Q2712405,wikidata_instance_of
+111,Dilwara Temples,unique_experiences,"The Delwada Temples or Delvada Temples are a group of Śvētāmbara Jain temples located about 2+1⁄2 kilometres from the Mount Abu settlement in Sirohi District, Rajasthan's only hill station.",https://en.wikipedia.org/wiki/Dilwara_Temples,wikipedia_summary_or_official
+112,Coaker's Walk,trip_types,"['cultural', 'photography']",https://www.tamilnadutourism.tn.gov.in/,wikidata_instance_of
+112,Coaker's Walk,unique_experiences,Official source: https://www.tamilnadutourism.tn.gov.in/,https://www.tamilnadutourism.tn.gov.in/,wikipedia_summary_or_official
+113,Yercaud Lake & Anna Park,trip_types,"['nature', 'photography', 'offbeat']",https://www.tamilnadutourism.tn.gov.in/,wikidata_instance_of
+113,Yercaud Lake & Anna Park,unique_experiences,Official source: https://www.tamilnadutourism.tn.gov.in/,https://www.tamilnadutourism.tn.gov.in/,wikipedia_summary_or_official
+114,Diu Fort,trip_types,"['heritage', 'history', 'photography']",https://www.wikidata.org/wiki/Q5283746,wikidata_instance_of
+114,Diu Fort,unique_experiences,The Diu Fortress is a Portuguese-built fortification located on the west coast of India in Diu.,https://en.wikipedia.org/wiki/Diu_Fortress,wikipedia_summary_or_official
+115,Devka Beach,trip_types,"['beach', 'nature', 'photography']",https://www.wikidata.org/wiki/Q26793782,wikidata_instance_of
+115,Devka Beach,unique_experiences,Official source: https://www.daman.nic.in/tourism/,https://www.daman.nic.in/tourism/,wikipedia_summary_or_official
+116,Jagannath Temple (Puri),trip_types,"['spiritual', 'cultural', 'heritage']",https://www.wikidata.org/wiki/Q1678260,wikidata_instance_of
+116,Jagannath Temple (Puri),altitude_m,1.0,https://www.wikidata.org/wiki/Q1678260,wikidata_elevation
+116,Jagannath Temple (Puri),unique_experiences,"The Jagannath Temple is a Hindu temple dedicated to Jagannath, a form of Vishnu.","https://en.wikipedia.org/wiki/Jagannath_Temple,_Puri",wikipedia_summary_or_official
+117,Konark Sun Temple,trip_types,"['spiritual', 'cultural', 'heritage']",https://www.wikidata.org/wiki/Q752091,wikidata_instance_of
+117,Konark Sun Temple,unique_experiences,"Konark Sun Temple is a 13th-century CE Hindu Sun temple at Konark about 35 kilometres (22 mi) northeast from Puri city on the coastline in Puri district, Odisha, India.",https://en.wikipedia.org/wiki/Konark_Sun_Temple,wikipedia_summary_or_official
+118,Lingaraj Temple,trip_types,"['spiritual', 'cultural', 'heritage']",https://www.wikidata.org/wiki/Q6553781,wikidata_instance_of
+118,Lingaraj Temple,unique_experiences,Lingaraj Temple Road is a station located in Bhubaneswar.,https://en.wikipedia.org/wiki/Lingaraj_Temple_Road_railway_station,wikipedia_summary_or_official
+119,Dhamek Stupa,trip_types,"['spiritual', 'cultural', 'heritage']",https://www.wikidata.org/wiki/Q1985137,wikidata_instance_of
+119,Dhamek Stupa,unique_experiences,"Dhamek Stupa is a massive stupa located in Deer Park at Sarnath in the state of Uttar Pradesh, India.",https://en.wikipedia.org/wiki/Dhamek_Stupa,wikipedia_summary_or_official
+120,Shri Krishna Janmabhoomi Temple,trip_types,"['spiritual', 'cultural', 'heritage']",https://uptourism.gov.in/,wikidata_instance_of
+120,Shri Krishna Janmabhoomi Temple,unique_experiences,Official source: https://uptourism.gov.in/,https://uptourism.gov.in/,wikipedia_summary_or_official
+121,Prem Mandir,trip_types,"['spiritual', 'cultural', 'heritage']",https://www.wikidata.org/wiki/Q7240150,wikidata_instance_of
+121,Prem Mandir,unique_experiences,The Sacred Heart Cathedral is a cathedral of the Syro-Malabar Catholic rite in Rajkot.,"https://en.wikipedia.org/wiki/Sacred_Heart_Cathedral,_Rajkot",wikipedia_summary_or_official
+122,Meenakshi Amman Temple,trip_types,"['spiritual', 'cultural', 'heritage']",https://www.wikidata.org/wiki/Q1424358,wikidata_instance_of
+122,Meenakshi Amman Temple,unique_experiences,"Meenakshi Temple, also known as Meenakshi Sundareswarar Temple, is a historic Hindu temple located on the southern bank of the Vaigai River in Madurai, Tamil Nadu, India.",https://en.wikipedia.org/wiki/Meenakshi_Temple,wikipedia_summary_or_official
+123,Tirumala Venkateswara Temple,trip_types,"['spiritual', 'cultural', 'heritage']",https://www.wikidata.org/wiki/Q9375937,wikidata_instance_of
+123,Tirumala Venkateswara Temple,unique_experiences,"The Venkateswara Temple of Tirumala or Sri Venkateswara Swami Temple is a Hindu temple situated in the hills of Tirumala, Tirupati Urban Mandal in the Tirupati district of Andhra Pradesh, India.","https://en.wikipedia.org/wiki/Venkateswara_Temple,_Tirumala",wikipedia_summary_or_official
+124,Kailasanathar Temple (Kanchipuram),trip_types,"['spiritual', 'cultural', 'heritage']",https://www.tamilnadutourism.tn.gov.in/,wikidata_instance_of
+124,Kailasanathar Temple (Kanchipuram),unique_experiences,Official source: https://www.tamilnadutourism.tn.gov.in/,https://www.tamilnadutourism.tn.gov.in/,wikipedia_summary_or_official
+125,Trimbakeshwar Jyotirlinga Temple,trip_types,"['spiritual', 'cultural', 'heritage']",https://maharashtratourism.gov.in/,wikidata_instance_of
+125,Trimbakeshwar Jyotirlinga Temple,unique_experiences,Official source: https://maharashtratourism.gov.in/,https://maharashtratourism.gov.in/,wikipedia_summary_or_official
+126,Bibi Ka Maqbara,trip_types,"['cultural', 'photography']",https://www.wikidata.org/wiki/Q856259,wikidata_instance_of
+126,Bibi Ka Maqbara,unique_experiences,"The Bibi Ka Maqbara is a tomb located in the city of Chhatrapati Sambhajinagar, formerly Aurangabad in the Indian state of Maharashtra.",https://en.wikipedia.org/wiki/Bibi_Ka_Maqbara,wikipedia_summary_or_official
+127,Ajanta Caves,trip_types,"['spiritual', 'cultural', 'heritage']",https://www.wikidata.org/wiki/Q184427,wikidata_instance_of
+127,Ajanta Caves,unique_experiences,The Ajanta Caves are 30 rock-cut Buddhist cave monuments dating from the second century BCE to about 480 CE in Aurangabad district of Maharashtra state in India.,https://en.wikipedia.org/wiki/Ajanta_Caves,wikipedia_summary_or_official
+128,Ellora Caves,trip_types,"['cultural', 'photography']",https://www.wikidata.org/wiki/Q189616,wikidata_instance_of
+128,Ellora Caves,unique_experiences,"The Ellora Caves are a UNESCO World Heritage Site in Sambhaji Nagar, India.",https://en.wikipedia.org/wiki/Ellora_Caves,wikipedia_summary_or_official
+129,Buland Darwaza (Fatehpur Sikri),trip_types,"['heritage', 'history', 'photography']",https://uptourism.gov.in/,wikidata_instance_of
+129,Buland Darwaza (Fatehpur Sikri),unique_experiences,Official source: https://uptourism.gov.in/,https://uptourism.gov.in/,wikipedia_summary_or_official
+130,Kathmandu Durbar Square,trip_types,"['heritage', 'cultural', 'photography']",https://www.wikidata.org/wiki/Q6122177,wikidata_instance_of
+130,Kathmandu Durbar Square,unique_experiences,"Kathmandu Durbar Square is a historically and culturally significant site in Kathmandu, Nepal.",https://en.wikipedia.org/wiki/Kathmandu_Durbar_Square,wikipedia_summary_or_official
+131,Sarangkot Viewpoint,trip_types,"['cultural', 'photography']",https://ntb.gov.np/,wikidata_instance_of
+131,Sarangkot Viewpoint,unique_experiences,Official source: https://ntb.gov.np/,https://ntb.gov.np/,wikipedia_summary_or_official
+132,Chitwan National Park,trip_types,"['wildlife', 'nature', 'photography']",https://www.wikidata.org/wiki/Q1075023,wikidata_instance_of
+132,Chitwan National Park,unique_experiences,Chitwan National Park is the first national park of Nepal.,https://en.wikipedia.org/wiki/Chitwan_National_Park,wikipedia_summary_or_official
+133,Lumbini,trip_types,"['cultural', 'photography']",https://www.wikidata.org/wiki/Q25104014,wikidata_instance_of
+133,Lumbini,unique_experiences,Lumbini Province is a province in western Nepal.,https://en.wikipedia.org/wiki/Lumbini_Province,wikipedia_summary_or_official
+134,Nagarkot View Tower,trip_types,"['cultural', 'photography']",https://ntb.gov.np/,wikidata_instance_of
+134,Nagarkot View Tower,unique_experiences,Official source: https://ntb.gov.np/,https://ntb.gov.np/,wikipedia_summary_or_official
+135,Bhaktapur Durbar Square,trip_types,"['heritage', 'cultural', 'photography']",https://www.wikidata.org/wiki/Q4900869,wikidata_instance_of
+135,Bhaktapur Durbar Square,altitude_m,1400.0,https://www.wikidata.org/wiki/Q4900869,wikidata_elevation
+135,Bhaktapur Durbar Square,unique_experiences,"Bhaktapur Durbar Square is a former royal palace complex located in Bhaktapur, Nepal.",https://en.wikipedia.org/wiki/Bhaktapur_Durbar_Square,wikipedia_summary_or_official
+136,Patan Durbar Square,trip_types,"['heritage', 'cultural', 'photography']",https://www.wikidata.org/wiki/Q7144236,wikidata_instance_of
+136,Patan Durbar Square,unique_experiences,Patan Durbar Square is situated at the centre of the city of Lalitpur in Nepal.,https://en.wikipedia.org/wiki/Patan_Durbar_Square,wikipedia_summary_or_official
+137,Bandipur Tudikhel Viewpoint,trip_types,"['cultural', 'photography']",https://ntb.gov.np/,wikidata_instance_of
+137,Bandipur Tudikhel Viewpoint,unique_experiences,Official source: https://ntb.gov.np/,https://ntb.gov.np/,wikipedia_summary_or_official
+138,Kanyam Tea Garden (Ilam),trip_types,"['nature', 'photography', 'offbeat']",https://ntb.gov.np/,wikidata_instance_of
+138,Kanyam Tea Garden (Ilam),unique_experiences,Official source: https://ntb.gov.np/,https://ntb.gov.np/,wikipedia_summary_or_official
+139,Janaki Mandir,trip_types,"['spiritual', 'cultural', 'heritage']",https://www.wikidata.org/wiki/Q3161830,wikidata_instance_of
+139,Janaki Mandir,unique_experiences,"Jānakī Mandir is a Hindu temple in Jānakpurdham, Nepal, dedicated to the Hindu goddess Sītā.",https://en.wikipedia.org/wiki/Janaki_Mandir,wikipedia_summary_or_official
+140,Mustang (Lo Manthang),trip_types,"['cultural', 'photography']",https://ntb.gov.np/,wikidata_instance_of
+140,Mustang (Lo Manthang),unique_experiences,Official source: https://ntb.gov.np/,https://ntb.gov.np/,wikipedia_summary_or_official
+141,Annapurna Base Camp,trip_types,"['cultural', 'photography']",https://www.wikidata.org/wiki/Q135734974,wikidata_instance_of
+141,Annapurna Base Camp,unique_experiences,Official source: https://ntb.gov.np/,https://ntb.gov.np/,wikipedia_summary_or_official
+142,Everest Base Camp (Lukla route),trip_types,"['cultural', 'photography']",https://ntb.gov.np/,wikidata_instance_of
+142,Everest Base Camp (Lukla route),unique_experiences,Official source: https://ntb.gov.np/,https://ntb.gov.np/,wikipedia_summary_or_official
+143,Phewa Lake,trip_types,"['nature', 'photography', 'offbeat']",https://www.wikidata.org/wiki/Q1192928,wikidata_instance_of
+143,Phewa Lake,altitude_m,915.0,https://www.wikidata.org/wiki/Q1192928,wikidata_elevation
+143,Phewa Lake,unique_experiences,Phewa Lake or Phewa Tal is a freshwater lake in Nepal formerly called Baidam Tal located in the south of the Pokhara Valley that includes Pokhara city and parts of Sarangkot and Kaskikot.,https://en.wikipedia.org/wiki/Phewa_Lake,wikipedia_summary_or_official
+144,Rara Lake,trip_types,"['nature', 'photography', 'offbeat']",https://www.wikidata.org/wiki/Q2120180,wikidata_instance_of
+144,Rara Lake,altitude_m,2990.0,https://www.wikidata.org/wiki/Q2120180,wikidata_elevation
+144,Rara Lake,unique_experiences,"Rara Lake, also known as Mahendra Lake, is the largest fresh water lake in the Nepalese Himalayas.",https://en.wikipedia.org/wiki/Rara_Lake,wikipedia_summary_or_official
+145,Gosaikunda,trip_types,"['nature', 'photography', 'offbeat']",https://www.wikidata.org/wiki/Q2565308,wikidata_instance_of
+145,Gosaikunda,altitude_m,4380.0,https://www.wikidata.org/wiki/Q2565308,wikidata_elevation
+145,Gosaikunda,unique_experiences,"Gosaikunda, also spelled Gosainkunda, is a lake in Nepal's Langtang National Park, located at an elevation of 4,380 m (14,370 ft) in the Rasuwa District with a surface area of 13.8 ha.",https://en.wikipedia.org/wiki/Gosaikunda,wikipedia_summary_or_official
+146,Everest Viewpoint (Namche),trip_types,"['cultural', 'photography']",https://ntb.gov.np/,wikidata_instance_of
+146,Everest Viewpoint (Namche),unique_experiences,Official source: https://ntb.gov.np/,https://ntb.gov.np/,wikipedia_summary_or_official
+147,Boudhanath Stupa,trip_types,"['spiritual', 'cultural', 'heritage']",https://ntb.gov.np/,wikidata_instance_of
+147,Boudhanath Stupa,unique_experiences,Official source: https://ntb.gov.np/,https://ntb.gov.np/,wikipedia_summary_or_official
+148,Buddha Dordenma,trip_types,"['cultural', 'photography']",https://www.wikidata.org/wiki/Q4097986,wikidata_instance_of
+148,Buddha Dordenma,unique_experiences,Great Buddha Dordenma is a gigantic Shakyamuni Buddha statue in the mountains of Bhutan celebrating the 60th anniversary of fourth king Jigme Singye Wangchuck.,https://en.wikipedia.org/wiki/Buddha_Dordenma_statue,wikipedia_summary_or_official
+149,Rinpung Dzong,trip_types,"['spiritual', 'cultural', 'heritage']",https://www.wikidata.org/wiki/Q59330112,wikidata_instance_of
+149,Rinpung Dzong,unique_experiences,"Rinpung Dzong, sometimes referred to as Paro Dzong, is a large dzong - Buddhist monastery and fortress - of the Drukpa Lineage of the Kagyu school in Paro District, Bhutan.",https://en.wikipedia.org/wiki/Rinpung_Dzong,wikipedia_summary_or_official
+150,Punakha Dzong,trip_types,"['spiritual', 'cultural', 'heritage']",https://www.wikidata.org/wiki/Q4383728,wikidata_instance_of
+150,Punakha Dzong,unique_experiences,"The Punakha Dzong, also known as Pungthang Dewa Chhenbi Phodrang, is the administrative centre of Punakha District in Punakha, Bhutan.",https://en.wikipedia.org/wiki/Punakha_Dzong,wikipedia_summary_or_official
+151,Phobjikha Valley,trip_types,"['nature', 'photography', 'offbeat']",https://www.wikidata.org/wiki/Q7186615,wikidata_instance_of
+151,Phobjikha Valley,unique_experiences,"The Phobjikha Valley ཕོབ་སྦྱིས་ཁ spelled as Pho-sbis-kha, is a vast U-shaped valley in central Bhutan.",https://en.wikipedia.org/wiki/Phobjikha_Valley,wikipedia_summary_or_official
+152,Jakar Dzong,trip_types,"['spiritual', 'cultural', 'heritage']",https://www.wikidata.org/wiki/Q4159741,wikidata_instance_of
+152,Jakar Dzong,unique_experiences,Jakar Dzong or Jakar Yugyal Dzong is the dzong or fortress of the Bumthang District in central Bhutan.,https://en.wikipedia.org/wiki/Jakar_Dzong,wikipedia_summary_or_official
+153,Haa Valley,trip_types,"['nature', 'photography', 'offbeat']",https://bhutan.travel/,wikidata_instance_of
+153,Haa Valley,unique_experiences,Official source: https://bhutan.travel/,https://bhutan.travel/,wikipedia_summary_or_official
+154,Trongsa Dzong,trip_types,"['spiritual', 'cultural', 'heritage']",https://www.wikidata.org/wiki/Q4463732,wikidata_instance_of
+154,Trongsa Dzong,unique_experiences,"Trongsa Dzong is the largest dzong fortress in Bhutan, located in Trongsa in Trongsa district, in the centre of the country.",https://en.wikipedia.org/wiki/Trongsa_Dzong,wikipedia_summary_or_official
+155,Wangdue Phodrang Dzong,trip_types,"['spiritual', 'cultural', 'heritage']",https://www.wikidata.org/wiki/Q728933,wikidata_instance_of
+155,Wangdue Phodrang Dzong,unique_experiences,Wangdue Phodrang District is a Thromde and dzongkhag (district) of central Bhutan.,https://en.wikipedia.org/wiki/Wangdue_Phodrang_District,wikipedia_summary_or_official
+156,Dochula Pass,trip_types,"['mountain', 'adventure', 'photography']",https://www.wikidata.org/wiki/Q24934773,wikidata_instance_of
+156,Dochula Pass,altitude_m,3100.0,https://www.wikidata.org/wiki/Q24934773,wikidata_elevation
+156,Dochula Pass,unique_experiences,"The Dochu La ( Dochu Pass, la means pass in Dzongkha) is a mountain pass in the snow covered Himalayas within Bhutan on the road from Thimphu to Punakha where 108 memorial chortens or stupas known as ""Druk Wangyal Chortens"" have been built by Ashi Dorji Wangmo Wangchuk, the eldest Queen Mother.",https://en.wikipedia.org/wiki/Dochula_Pass,wikipedia_summary_or_official
+157,Jigme Dorji National Park,trip_types,"['wildlife', 'nature', 'photography']",https://www.wikidata.org/wiki/Q1265588,wikidata_instance_of
+157,Jigme Dorji National Park,unique_experiences,"Jigme Dorji National Park (JDNP), named after the late Jigme Dorji Wangchuck, is the second-largest National Park of Bhutan.",https://en.wikipedia.org/wiki/Jigme_Dorji_National_Park,wikipedia_summary_or_official
+158,Gangtey Monastery,trip_types,"['spiritual', 'cultural', 'heritage']",https://bhutan.travel/,wikidata_instance_of
+158,Gangtey Monastery,unique_experiences,Official source: https://bhutan.travel/,https://bhutan.travel/,wikipedia_summary_or_official
+159,Tiger's Nest Monastery (Paro Taktsang),trip_types,"['spiritual', 'cultural', 'heritage']",https://bhutan.travel/,wikidata_instance_of
+159,Tiger's Nest Monastery (Paro Taktsang),unique_experiences,Official source: https://bhutan.travel/,https://bhutan.travel/,wikipedia_summary_or_official

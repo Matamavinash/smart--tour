@@ -1,0 +1,13 @@
+{
+  "input_rows": 150,
+  "strict_added_rows_targeted": 57,
+  "updated_rows": 57,
+  "rows_with_wikidata_entity": 39,
+  "rows_with_wikipedia_summary": 37,
+  "rows_with_elevation": 7,
+  "evidence_rows": 121,
+  "outputs": {
+    "dataset": "smarttour_artifacts\\destinations_processed.researched.csv",
+    "evidence": "smarttour_artifacts\\added_rows_field_sources.csv"
+  }
+}
